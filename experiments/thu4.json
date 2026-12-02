@@ -1,0 +1,31 @@
+{
+  "note": "Từ thu3, thêm augmentation nâng cao gồm mosaic, đổi phong cách FDA và dán thêm person/car cỡ nhỏ lên ảnh synthetic để cải thiện phát hiện người đi bộ.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 0.8
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 2,
+    "paste_person": 3,
+    "brightness": 0.2,
+    "contrast": 0.2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

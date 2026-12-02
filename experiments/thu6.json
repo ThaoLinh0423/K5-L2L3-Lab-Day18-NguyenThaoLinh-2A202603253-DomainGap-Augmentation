@@ -1,0 +1,32 @@
+{
+  "note": "Từ thu5, thêm offline histogram matching và dán thêm người/xe cỡ nhỏ lên ảnh synthetic (copies=1) cùng 1000 bước train imgsz=640 freeze=0 để tối ưu AP50 cả car và person.",
+  "real": 5,
+  "synth": {
+    "count": 112,
+    "night": 0,
+    "rain": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 0.8,
+    "mixup": 0.1
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist",
+    "paste_car": 2,
+    "paste_person": 3,
+    "brightness": 0.15,
+    "contrast": 0.15
+  },
+  "iterations": 1000,
+  "imgsz": 640,
+  "freeze": 0
+}
